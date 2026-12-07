@@ -11,6 +11,7 @@
     </itunes:owner>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://keitaito123n.github.io/podcast-feed/cover.jpg"/>
     <item>
       <title>AIニュース、で、私にどう関係あるの？ 第1回 賢さ競争から、仕事を終わらせる競争へ</title>
       <description>むぎとアキが今週のAIニュース（Amazon Ergo、シャープのAI-OCR、Ai2の小型調査エージェント）を暮らしと仕事の目線で解説。AIエージェントの仕組みと安全な使い方、AI要約の検証実験、副収入Q&amp;Aまで。</description>
