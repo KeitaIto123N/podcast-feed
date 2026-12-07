@@ -60,5 +60,13 @@
       <pubDate>Sun, 06 Dec 2026 22:38:39 +0000</pubDate>
       <itunes:duration>00:09:50</itunes:duration>
     </item>
+    <item>
+      <title>AIニュース、で、私にどう関係あるの？ 第7回 AIが、つながり、現場に入り、机の上に座った週</title>
+      <description>むぎとアキが今週のAIニュース（エージェント連携コンソーシアム、日本のバーティカルAI戦略、卓上ロボットNIA）を暮らしと仕事の目線で解説。エージェント間の受け渡しメモ、価格数字の検証実験、副収入Q&amp;Aまで。</description>
+      <enclosure url="https://muse.ai/podcasts/media/1444594728731743/e5f0dd10-b4fb-4a4f-afa1-9a9f816f9d2c/ep-c0a890a7-f701-4565-9fca-6c5929760a63.mp3" type="audio/mpeg" length="0"/>
+      <guid isPermaLink="false">d28ac37e-64ca-4941-bf88-3b5cd95e6726</guid>
+      <pubDate>Mon, 07 Dec 2026 22:38:12 +0000</pubDate>
+      <itunes:duration>00:08:38</itunes:duration>
+    </item>
   </channel>
 </rss>
