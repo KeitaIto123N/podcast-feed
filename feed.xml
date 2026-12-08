@@ -68,5 +68,13 @@
       <pubDate>Mon, 07 Dec 2026 22:38:12 +0000</pubDate>
       <itunes:duration>00:08:38</itunes:duration>
     </item>
+    <item>
+      <title>AIニュース、で、私にどう関係あるの？ 第8回 AIが、家族のトークと、翻訳と、買い物かごに入ってきた週</title>
+      <description>むぎとアキが今週のAIニュース（LINEのトークで使える「お願い」機能、翻訳特化AIの低価格API、AIに買い物を任せる実証実験）を暮らしと仕事の目線で解説。みんなの前でAIに頼むときの確認、翻訳の無料枠の検証実験、副収入Q&amp;Aまで。</description>
+      <enclosure url="https://muse.ai/podcasts/media/1444594728731743/e5f0dd10-b4fb-4a4f-afa1-9a9f816f9d2c/ep-9241af8c-e9e6-416e-97b1-cee8fe887a20.mp3" type="audio/mpeg" length="9552894"/>
+      <guid isPermaLink="false">6dc0b375-058b-45e7-8f2d-76ca4d2057e6</guid>
+      <pubDate>Tue, 08 Dec 2026 22:39:21 +0000</pubDate>
+      <itunes:duration>00:09:55</itunes:duration>
+    </item>
   </channel>
 </rss>
