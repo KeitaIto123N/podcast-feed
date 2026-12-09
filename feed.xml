@@ -76,5 +76,13 @@
       <pubDate>Tue, 08 Dec 2026 22:39:21 +0000</pubDate>
       <itunes:duration>00:09:55</itunes:duration>
     </item>
+    <item>
+      <title>むぎとアキのAIニュース 第9回 AIが、地図と帳簿と、人の心の入り口に立った週</title>
+      <description>むぎとアキが今週のAIニュース（記事を地図にするMaproom、承認してから帳簿を変える会計AI、AIの説得力を測った英国の研究）を暮らしと仕事の目線で解説。承認ゲートの作り方、数字の検証実験、副収入Q&amp;Aまで。</description>
+      <enclosure url="https://muse.ai/podcasts/media/1444594728731743/83d5ba8d-7911-4be4-933a-287945bb4e41/ep-42ae46c3-e626-454f-9218-d30dbb7e26cb.mp3" type="audio/mpeg" length="9309822"/>
+      <guid isPermaLink="false">76201052-bf2f-4b34-b685-9eeef54dd9ca</guid>
+      <pubDate>Wed, 09 Dec 2026 22:38:46 +0000</pubDate>
+      <itunes:duration>00:09:40</itunes:duration>
+    </item>
   </channel>
 </rss>
