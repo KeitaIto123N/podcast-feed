@@ -84,5 +84,13 @@
       <pubDate>Wed, 09 Dec 2026 22:38:46 +0000</pubDate>
       <itunes:duration>00:09:40</itunes:duration>
     </item>
+    <item>
+      <title>むぎとアキのAIニュース 第10回 AIが同僚の席と、運転席の隣と、世界の物差しに座った週</title>
+      <description>むぎとアキが今週のAIニュース（企業向けGeminiエージェントとminis、Rivianの運転支援Point to Point、OECDの62か国調査）を暮らしと仕事の目線で解説。最初の仕事の渡し方、数字の検証実験、副収入Q&amp;Aまで。</description>
+      <enclosure url="https://muse.ai/podcasts/media/1444594728731743/83d5ba8d-7911-4be4-933a-287945bb4e41/ep-90c317c8-5a12-4f3b-b85c-287ebef43982.mp3" type="audio/mpeg" length="9980670"/>
+      <guid isPermaLink="false">67b042a9-45dd-4b87-910a-cfb70b5e13a6</guid>
+      <pubDate>Thu, 10 Dec 2026 22:38:26 +0000</pubDate>
+      <itunes:duration>00:10:22</itunes:duration>
+    </item>
   </channel>
 </rss>
